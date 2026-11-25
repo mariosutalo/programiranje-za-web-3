@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+  <% locals.pageStyles.push("/styles/pages/cart.css") %> 
+  <%- include('./shared/head.ejs') %>
+  <body>
+    <%- include('./shared/header.ejs') %>
+    <table class="app-table">
+        <thead>
+            <tr>
+                <th>Name</th>
+                <th>Price</th>
+                <th>Quantity</th>
+                <th>Total</th>
+            </tr>
+        </thead>
+        <tbody>
+            <% locals.cart.cartItems.forEach(cartItem=> { %>
+                <tr>
+                    <td>
+                        <%= cartItem.name %>
+                    </td>
+                    <td>
+                        <%= cartItem.price %>
+                    </td>
+                    <td>
+                        <%= cartItem.quantity %>
+                    </td>
+                    <td>
+                        <%= cartItem.total %> €
+                    </td>
+                </tr>
+                <% }) %>
+        </tbody>
+    </table>
+    <%- include('./shared/footer.ejs') %>
+  </body>
+</html>
