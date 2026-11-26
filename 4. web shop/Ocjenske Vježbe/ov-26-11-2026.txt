@@ -1,0 +1,2 @@
+- napraviti novu rutu  na koju se dođe na urlom localhost:3000/user-sessions
+- prikazati sve sesije iz baze na toj ruti
