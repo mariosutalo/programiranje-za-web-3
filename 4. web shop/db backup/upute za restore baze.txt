@@ -1,0 +1,4 @@
+1. drop staru schemu shop
+2. pokrenuti sql: create database shop;
+3. use shop;
+4. zalijepiti sql backup u editor i pokrenuti skriptu
