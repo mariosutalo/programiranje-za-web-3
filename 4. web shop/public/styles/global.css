@@ -1,35 +1,37 @@
 :root {
-    --primary: #be3279;
-    --primary-hover:#df4994;
-    --color2: #89ba19;
-    --color3: #f6f8f6;
-    --color4: #111813;
-    --color5:#9b9b9b;
-    --color6:#ececec;
-    --main-font: "sans-serif"
+  --primary: #be3279;
+  --primary-hover: #df4994;
+  --color2: #89ba19;
+  --color3: #f6f8f6;
+  --color4: #111813;
+  --color5: #9b9b9b;
+  --color6: #ececec;
+  --color7: #c43838;
+  --color7-hover: #d04747;
+  --main-font: "sans-serif";
 }
 
 body {
-    background-color: var(--color3);
-    font-family: var(--main-font);
+  background-color: var(--color3);
+  font-family: var(--main-font);
 }
 
 .page-link {
-    color: var(--primary);
-    text-decoration: none;
-    font-weight: 500;
+  color: var(--primary);
+  text-decoration: none;
+  font-weight: 500;
 }
 
 .container-div {
-    width: 100%;
-    padding: 3rem 20px;
-    max-width: 1240px;
-    margin-left: auto;
-    margin-right: auto;
+  width: 100%;
+  padding: 3rem 20px;
+  max-width: 1240px;
+  margin-left: auto;
+  margin-right: auto;
 }
 .form-input {
-    padding: 10px 20px;
-    font-size: 1rem;
+  padding: 10px 20px;
+  font-size: 1rem;
 }
 
 .app-table th {
@@ -55,4 +57,41 @@ body {
 
 .app-table tbody tr td {
   padding: 13px 18px;
+}
+
+.app-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.625rem;
+  width: 100%;
+  padding: 0.875rem 1.5rem;
+  background-color: var(--primary);
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  font-size: 0.9375rem;
+  font-weight: 600;
+  letter-spacing: 0.025em;
+  cursor: pointer;
+  transition:
+    background-color 0.2s ease,
+    transform 0.1s ease,
+    box-shadow 0.2s ease;
+}
+
+.app-button:hover {
+  background-color: var(--primary-hover);
+}
+
+.app-button:active {
+  transform: translateY(1px);
+}
+
+.delete-button {
+  background-color: var(--color7);
+}
+
+.delete-button:hover {
+  background-color: var(--color7-hover);
 }

@@ -21,7 +21,10 @@
                             <span>
                                 Total <%= cartItem.total %> €
                             </span>
-                            <button>Delete</button>
+                            <form action="/cart/delete" method="post">
+                                <input type="hidden" name="cartItemId" value="<%= cartItem.id %>">
+                                <button type="submit" class="app-button delete-button">Delete</button>
+                            </form>
                         </div>
                         <% }) %>
         </div>

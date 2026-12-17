@@ -20,6 +20,7 @@ router.get("/", async (req, res) => {
   for (let index = 0; index < cartItemsDbResult.length; index++) {
     const cartDbItem = cartItemsDbResult[index];
     const cartItem = {
+      id: cartDbItem.id,
       name: cartDbItem.name,
       price: Number(cartDbItem.price),
       quantity: Number(cartDbItem.quantity),
@@ -30,4 +31,7 @@ router.get("/", async (req, res) => {
   }
 
   res.render("cart", { pageName: "Cart", cart: cart });
+});
+
+router.post("/delete", (req, res) => {
 });
