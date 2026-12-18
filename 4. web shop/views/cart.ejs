@@ -4,31 +4,34 @@
   <%- include('./shared/head.ejs') %>
   <body>
     <%- include('./shared/header.ejs') %>
-    <section>
-        <div class="container-div">
-            <h2>Your Cart</h2>
-           <% locals.cart.cartItems.forEach(cartItem=> { %>
-                        <div class="cart-item-div">
-                            <span>
-                                <%= cartItem.name %>
-                            </span>
-                            <span>
-                                <%= cartItem.price %> € 
-                            </span>
-                            <span>
-                                Quantity <%= cartItem.quantity %>
-                            </span>
-                            <span>
-                                Total <%= cartItem.total %> €
-                            </span>
-                            <form action="/cart/delete" method="post">
-                                <input type="hidden" name="cartItemId" value="<%= cartItem.id %>">
-                                <button type="submit" class="app-button delete-button">Delete</button>
-                            </form>
-                        </div>
-                        <% }) %>
-        </div>
-    </section>
+    <div class="main-content">
+        <section>
+                <div class="container-div">
+                    <h2>Your Cart</h2>
+                <% locals.cart.cartItems.forEach(cartItem=> { %>
+                                <div class="cart-item-div">
+                                    <span>
+                                        <%= cartItem.name %>
+                                    </span>
+                                    <span>
+                                        <%= cartItem.price %> € 
+                                    </span>
+                                    <span>
+                                        Quantity <%= cartItem.quantity %>
+                                    </span>
+                                    <span>
+                                        Total <%= cartItem.total %> €
+                                    </span>
+                                    <form action="/cart/delete" method="post">
+                                        <input type="hidden" name="cartItemId" value="<%= cartItem.id %>">
+                                        <button type="submit" class="app-button delete-button">Delete</button>
+                                    </form>
+                                </div>
+                                <% }) %>
+                </div>
+            </section>
+    </div>
+    
     <%- include('./shared/footer.ejs') %>
   </body>
 </html>

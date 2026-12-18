@@ -1,10 +1,11 @@
 <!DOCTYPE html>
 <html lang="en">
-<% locals.pageStyles.push("/styles/pages/index.css") %>
-<%- include('./shared/head.ejs') %>
-    <body>
-        <%- include('./shared/header.ejs') %>
-            <main>
+  <% locals.pageStyles.push("/styles/pages/index.css") %> <%-
+  include('./shared/head.ejs') %>
+  <body>
+    <%- include('./shared/header.ejs') %>
+    <div class="main-content">
+        <main>
                 <section>
                     <% if(locals.products.length===0) {%>
                         <h2>No products</h2>
@@ -60,7 +61,8 @@
                         </div>
                 </section>
             </main>
-            <%- include('./shared/footer.ejs') %>
-    </body>
+    </div>
 
+    <%- include('./shared/footer.ejs') %>
+  </body>
 </html>
