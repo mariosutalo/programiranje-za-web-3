@@ -33,5 +33,12 @@ router.get("/", async (req, res) => {
   res.render("cart", { pageName: "Cart", cart: cart });
 });
 
-router.post("/delete", (req, res) => {
+router.post("/delete", async (req, res) => {
+  const cartItemId = req.body.cartItemId;
+  const cartItemDeleteQuery = `
+    delete from cart_item
+    where id = ${cartItemId}
+  `;
+  const [deleteItemDbResult] = await dbConnection.query(cartItemDeleteQuery)
+  res.redirect("/cart")
 });
